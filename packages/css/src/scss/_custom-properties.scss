@@ -1,5 +1,5 @@
 
-:root {
+@mixin custom-properties {
   --color-blue-100: rgb(247, 248, 249);
   --color-blue-200: rgb(178, 190, 201);
   --color-blue-300: rgb(76, 103, 129);
@@ -45,7 +45,7 @@
   --font-second-family: 'Crimson Text', serif;
   --font-base-size: 16px;
   --font-weight-bold: 700;
-  --font-weight-regular: 400;
+  --font_weight_regular: 400;
   --font-weight-semibold: 600;
   --space-xxx-small: 2px;
   --space-xx-small: 4px;
